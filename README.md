@@ -2,7 +2,7 @@
 
 # Safi-Ullah Safeer
 
-**DevOps & Cloud Engineer** · **AWS Certified Solutions Architect – Associate**
+**DevOps Engineer** · **AWS Certified Solutions Architect – Associate** · **2+ Years Experience**
 
 Mirpur, Azad Kashmir, Pakistan
 
@@ -14,7 +14,7 @@ Mirpur, Azad Kashmir, Pakistan
 
 ## Professional Summary
 
-DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. Designed **multi-AZ VPC networks**, implemented **serverless cost-optimization workflows**, and deployed **containerized SaaS applications** through technical projects, the **Buildables DevOps Fellowship**, and a **Cloud & Network internship at Corvit Networks**. AWS Certified Solutions Architect – Associate and founder of **AWS Student Builder Group MUST**, a 500+ member cloud community.
+DevOps Engineer with **2 years of experience** across AWS infrastructure, Terraform and Ansible (IaC), Docker, Kubernetes, Linux, and cloud automation. Designed **multi-AZ VPC networks**, built **CI/CD pipelines**, implemented **monitoring and observability** (CloudWatch, Prometheus, Grafana), and deployed **containerized SaaS applications** through technical projects, the **Buildables DevOps Fellowship**, and a **Cloud & Network internship at Corvit Networks**. AWS Certified Solutions Architect – Associate and founder of **AWS Student Builder Group MUST**, a 500+ member cloud community.
 
 ---
 
@@ -22,12 +22,14 @@ DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure
 
 | Domain | Technologies |
 | --- | --- |
-| Cloud (AWS) | EC2, S3, RDS, Route 53, Elastic Load Balancing, CloudFront, VPC, Lambda |
+| Cloud (AWS) | EC2, S3, RDS, Route 53, Elastic Load Balancing, Auto Scaling, CloudFront, VPC, Lambda, EBS |
 | Infrastructure as Code | Terraform (HCL), Ansible |
-| Containers & Orchestration | Docker, Docker Compose, Kubernetes |
-| CI/CD & Automation | Jenkins, Jenkins Shared Libraries, GitHub Actions, Bash |
-| Systems & Databases | Linux, Nginx, Apache, MySQL, MariaDB |
-| Languages | Python, Bash, Groovy, HCL, TypeScript |
+| Containers & Orchestration | Docker, Docker Compose, Kubernetes, Helm |
+| CI/CD & Automation | Jenkins, Jenkins Shared Libraries, GitHub Actions, Bash Scripting |
+| Monitoring & Observability | Amazon CloudWatch, Prometheus, Grafana, AWS CloudTrail, centralized logging, alerting & dashboards, uptime & cost monitoring |
+| Security & Networking | AWS IAM, least-privilege policies, Security Groups & NACLs, AWS WAF, AWS Secrets Manager, TLS/SSL (Let's Encrypt), SSH hardening, VPC design & subnetting |
+| Systems & Databases | Linux Administration, Nginx, Apache, MySQL, MariaDB, PostgreSQL, Amazon RDS, Amazon S3, backup & recovery |
+| Languages & Tools | Python, Bash, Groovy, HCL, TypeScript, Git & GitHub, Jira, Agile / Scrum |
 
 ---
 
