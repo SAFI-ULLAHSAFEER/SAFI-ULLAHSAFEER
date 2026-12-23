@@ -14,7 +14,7 @@ Mirpur, Azad Kashmir, Pakistan
 
 ## Professional Summary
 
-DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. Designed **multi-AZ VPC networks**, implemented **serverless cost-optimization workflows**, and deployed **containerized SaaS applications** through technical projects, the **Buildables DevOps Fellowship**, and a **Cloud & Network internship at Corvit Networks**. AWS Certified Solutions Architect – Associate and founder of **AWS Cloud Club MUST**, a 500+ member cloud community.
+DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation. Designed **multi-AZ VPC networks**, implemented **serverless cost-optimization workflows**, and deployed **containerized SaaS applications** through technical projects, the **Buildables DevOps Fellowship**, and a **Cloud & Network internship at Corvit Networks**. AWS Certified Solutions Architect – Associate and founder of **AWS Student Builder Group MUST**, a 500+ member cloud community.
 
 ---
 
@@ -33,11 +33,11 @@ DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure
 
 ## Experience
 
-### Founder & Captain — AWS Cloud Club, MUST
+### Founder & Captain — AWS Student Builder Group, MUST
 `Mar 2023 – Present` · Mirpur, Azad Kashmir
 
-- Founded the first AWS Cloud Club in Mirpur and grew it to a 500+ member community across Pakistan.
-- Earned AWS Certified Cloud Practitioner through the AWS Cloud Club initiative (fully funded).
+- Founded the first AWS Student Builder Group in Mirpur and grew it to a 500+ member community across Pakistan.
+- Earned AWS Certified Cloud Practitioner through the AWS Student Builder Group initiative (fully funded).
 - Distributed 5 fully funded AWS Cloud Practitioner exam vouchers to top-performing members.
 - Built a peer-to-peer learning framework supporting members through AWS certification paths.
 
@@ -59,7 +59,7 @@ DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure
 
 | Project | Scope & Impact | Stack |
 | --- | --- | --- |
-| **EduOBEAI** ([Portfolio](https://safi-ullahsafeer.github.io)) | AI-powered SaaS platform automating Outcome-Based Education: maps CLOs to PLOs/PEOs, computes attainment, and generates accreditation-ready reports in real time. AWS #AIdeas semifinalist (10,000+ entries); Top Trending on AWS Builder Center. | AWS EC2, RDS, S3, Route 53, ELB, AI/SaaS |
+| **EduOBEAI** ([Portfolio](https://safi-ullahsafeer.github.io)) | AI-powered SaaS platform automating Outcome-Based Education: maps CLOs to PLOs/PEOs, computes attainment, and generates accreditation-ready reports in real time. AWS #AIdeas Top 300 semi-finalist (10,000+ entries); Top Trending on AWS Builder Center. | AWS EC2, RDS, S3, Route 53, ELB, AI/SaaS |
 | **Bab-Alyemen Loyalty Platform** ([Repo](https://github.com/SAFI-ULLAHSAFEER/Bakery-Website) · [Live](https://bakery-website-iota-rose.vercel.app)) | Full-stack customer retention platform for Shawarma Bab-Alyemen: multilingual site (EN/FR/AR + RTL), QR registration, stamps + points loyalty, in-store POS, PWA customer portal, and admin dashboard. | Next.js 16, React 19, TypeScript, Prisma, PostgreSQL, Tailwind CSS |
 | **Secure LAMP Stack with Ansible** ([Repo](https://github.com/SAFI-ULLAHSAFEER/lamp-ansible)) | Automated deployment of a hardened LAMP stack: Nginx reverse proxy, Apache, PHP-FPM 8.3, MariaDB, and Let's Encrypt SSL auto-renewal; only ports 80/443 exposed. | Ansible, Nginx, Apache, MariaDB, Linux |
 | **Two-Tier Flask App Deployment** ([Repo](https://github.com/SAFI-ULLAHSAFEER/two-tier-flask-app)) | Containerized two-tier application with a Flask backend and MySQL database, orchestrated via Docker Compose and multi-container networking. | Docker, Docker Compose, Flask, MySQL |
@@ -73,8 +73,8 @@ DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure
 
 - **AWS Certified Solutions Architect – Associate** — Amazon Web Services
 - **AWS Certified Cloud Practitioner** — Amazon Web Services · Jun 2025
-- **AWS Cloud Club Captain** — Amazon Web Services · Official Recognition
-- **AWS Affiliation Certificate** — AWS Cloud Club, Azad Kashmir Chapter
+- **AWS Student Builder Group Captain** — Amazon Web Services · Official Recognition
+- **AWS Affiliation Certificate** — AWS Student Builder Group, Azad Kashmir Chapter
 
 ---
 
@@ -87,5 +87,5 @@ DevOps & Cloud Engineer with **2 years of experience** across AWS infrastructure
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/safiullah-abbasi](https://www.linkedin.com/in/safiullah-abbasi/)
-- **Portfolio:** [safi-ullahsafeerportfolio.vercel.app](https://safi-ullahsafeer.github.io)
+- **Portfolio:** [safi-ullahsafeer.github.io](https://safi-ullahsafeer.github.io)
 - **Email:** [Safiullahsafeer454@gmail.com](mailto:Safiullahsafeer454@gmail.com)
