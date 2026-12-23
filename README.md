@@ -120,7 +120,7 @@ I'm a **Computer Systems Engineering** student at **Mirpur University of Science
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SAFI-ULLAHSAFEER&show_icons=true&include_all_commits=true&hide_border=true&title_color=00D4AA&icon_color=00D4AA&text_color=c9d1d9&bg_color=0D1117)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SAFI-ULLAHSAFEER&show_icons=true&hide_border=true&title_color=00D4AA&icon_color=00D4AA&text_color=c9d1d9&bg_color=0D1117)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SAFI-ULLAHSAFEER&layout=compact&langs_count=8&hide_border=true&title_color=00D4AA&text_color=c9d1d9&bg_color=0D1117)
 
