@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D4AA&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Safi-Ullah+Safeer;DevOps+Engineer+%26+Cloud+Enthusiast;AWS+Certified+Cloud+Practitioner;Founder+%26+Captain+%40+AWS+Cloud+Club+MUST" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00D4AA&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Safi-Ullah+Safeer;DevOps+%26+Cloud+Engineer;AWS+Certified+Solutions+Architect+%E2%80%93+Associate;Founder+%26+Captain+%40+AWS+Cloud+Club+MUST" alt="Typing SVG" />
 
-### DevOps Engineer · Cloud Enthusiast · AWS Certified
+### DevOps & Cloud Engineer · AWS Certified Solutions Architect – Associate
 
 Building reliable, scalable infrastructure with a passion for automation, Linux systems, and cloud-native deployments.
 
@@ -19,12 +19,14 @@ Building reliable, scalable infrastructure with a passion for automation, Linux 
 
 ## About Me
 
-I'm a **Computer Systems Engineering** student at **Mirpur University of Science & Technology (MUST)**, Mirpur AJK, with a laser focus on **DevOps, cloud infrastructure, and automation**. My core interest lies in eliminating manual toil — from shell scripting to cloud-native architectures.
+I'm a **DevOps & Cloud Engineer** with **2 years of experience** and hands-on expertise in **AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation**.
 
-- **AWS Certified Cloud Practitioner** (Jun 2025)
+- **AWS Certified Solutions Architect – Associate** and **AWS Certified Cloud Practitioner** (Jun 2025)
+- Designed **multi-AZ VPC networks**, implemented **serverless cost-optimization workflows**, and deployed **containerized SaaS applications** through technical projects, the **Buildables DevOps Fellowship**, and my **Corvit Networks internship**
 - **Founder & Captain** of **AWS Cloud Club MUST** — the first AWS Cloud Club in Mirpur, nurturing a community of **500+ students**
 - **Cloud & Network Intern** at Corvit Networks Pvt. Ltd., Rawalpindi (Aug 2025 – Oct 2025)
 - Semifinalist among **10,000+ entries** in the **AWS #AIdeas** competition with **EduOBEAI**
+- Computer Systems Engineering student at **Mirpur University of Science & Technology (MUST)**, Mirpur AJK
 - I believe in learning in public and building together
 
 ---
@@ -39,6 +41,8 @@ I'm a **Computer Systems Engineering** student at **Mirpur University of Science
 ![Amazon RDS](https://img.shields.io/badge/Amazon_RDS-527FFF?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![CloudFront](https://img.shields.io/badge/CloudFront-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 
 **Containers & Orchestration**
 
@@ -91,13 +95,10 @@ I'm a **Computer Systems Engineering** student at **Mirpur University of Science
 
 ## Experience
 
-### Founder & Captain — AWS Cloud Club, MUST
-`Mar 2023 – Present` · Mirpur, AJK
-
-- Established the first AWS Cloud Club in Mirpur, growing a community of 500+ students across Pakistan.
-- Earned AWS Certified Cloud Practitioner through the AWS Cloud Club initiative (100% funded).
-- Distributed 5 fully funded AWS Cloud Practitioner exam vouchers to top-performing members.
-- Fostering a peer-to-peer learning culture to help beginners confidently start their AWS journey.
+### Buildables DevOps Fellowship
+- Hands-on AWS infrastructure, Terraform Infrastructure as Code (IaC), Docker, Linux, and cloud automation.
+- Designed multi-AZ VPC networks and implemented serverless cost-optimization workflows.
+- Deployed containerized SaaS applications through technical projects.
 
 ### Cloud & Network Intern — Corvit Networks Pvt. Ltd.
 `Aug 2025 – Oct 2025` · Rawalpindi, Pakistan
@@ -106,10 +107,19 @@ I'm a **Computer Systems Engineering** student at **Mirpur University of Science
 - Supported system monitoring, troubleshooting, and performance optimization tasks.
 - Collaborated on deployments and network security configurations with senior engineers.
 
+### Founder & Captain — AWS Cloud Club, MUST
+`Mar 2023 – Present` · Mirpur, AJK
+
+- Established the first AWS Cloud Club in Mirpur, growing a community of 500+ students across Pakistan.
+- Earned AWS Certified Cloud Practitioner through the AWS Cloud Club initiative (100% funded).
+- Distributed 5 fully funded AWS Cloud Practitioner exam vouchers to top-performing members.
+- Fostering a peer-to-peer learning culture to help beginners confidently start their AWS journey.
+
 ---
 
 ## Certifications
 
+- **AWS Certified Solutions Architect – Associate** — Amazon Web Services
 - **AWS Certified Cloud Practitioner** — Amazon Web Services · Jun 2025
 - **AWS Cloud Club Captain Badge** — Amazon Web Services · Official Recognition
 - **AWS Affiliation Certificate** — AWS Cloud Club, Azad Kashmir Chapter
